@@ -119,7 +119,7 @@ export default function App() {
                 Allumer la lumière
               </button>
               {best > 0 && <div className="text-xs text-amber-200/70 sm:text-sm">🏆 Meilleur score : {best}</div>}
-              <p className="text-[10px] text-amber-200/60">Créé par Geoffroy Streit (Hylst) avec l'aide d'une IA.</p>
+              <p className="text-[10px] text-amber-200/60">Créé par Geoffroy Streit (Hylst) avec l'aide d'une IA. Graphismes générés par IA.</p>
             </div>
           </div>
         )}
